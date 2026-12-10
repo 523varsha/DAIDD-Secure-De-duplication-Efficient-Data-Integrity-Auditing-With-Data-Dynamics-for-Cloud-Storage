@@ -1,0 +1,164 @@
+COUNT THE DIGITS
+
+int n = 58321;
+int count = 0;
+ while(n>0){
+  n = n/10;
+  count++;
+}
+s.o.p(count);
+
+SUM OF DIGITS
+
+int n= 4567
+int sum = 0;
+while(n>0){
+  int didgit = n % 10;
+  sum = sum + digit;
+  n = n / 10;
+}
+s.o.p(sum);
+
+PALINDROME NUMBER
+
+Scanner sc = new Scanner(system.in);
+int n =sc.nextInt();
+int original = n;
+int  reverese = 0;
+while(n>0){
+int digit = n % 10;
+reverse = reverse * 10 + digit;
+n = n \ 10;
+}
+if(original == n){
+System.out.println("it is palindrome");
+}
+else{
+System.out.println("not a palindrome");
+}
+
+
+
+COUNT VOWELS
+
+String str = "education";
+int count = 0;
+
+for(int i=0; i<str.length(); i++){
+ char ch = Character.toLowerCase(str.charAt(i));
+   if(ch == 'a' || ch == 'e' || ch == 'i' || ch == 'o' ||ch == 'u')
+{
+count++;
+}
+
+}
+s.o.p(count);
+
+
+SECOND LARGEST
+
+int[] arr = {25, 10, 45, 30, 15};
+int largest = arr[0];
+int SecondLargest = Integer.MIN_VALUE;
+
+for(int i=1; i<arr.length; i++){
+   if (arr[i] > largest){
+     SecondLargest= largest;
+     largest = arr[i];
+}
+   else(arr[i] > largest && arr[i] < SecondLargest){
+     SecondLargest = arr[i];
+        
+}
+}
+
+FREQUENCY OF A CHARACTER
+
+String str = "banana";
+int target = 'a' ; 
+int count = 0;
+
+for(int i=0; i<str.length(); i++){
+ if(str.charAt(i) == target){
+ count++;
+}
+
+}
+s.o.p(count);
+
+
+
+APTITUDE SECTION 
+
+7- 70
+8- 25
+9-20
+10-1800
+11-34,500
+12-20
+
+
+REASONING
+
+13-43
+14-64
+15-EPH
+16-KBWB
+17- Cuts
+
+
+SQL SECTION
+
+SELECT COUNT(*) FROM employees;
+SELECT MAX(salary) FROM employees;
+SELECT MIN(salary) FROM employees;
+SELECT AVG(salary) FROM employees;
+SELECT * FROM employees GROUP BY department;
+SELECT AVG(salary) FROM employees GROUP BY depatments;
+SELECT department, COUNT(*) FROM employees HAVING COUNT(*) >1;
+
+
+
+18-SELECT COUNT(*) FROM employees;
+19-SELECT MAX(salary) FROM employees;
+20-SELECT COUNT(*) FROM employees GROUP BY department;
+21-SELECT AVG(salary) FROM employees GROUP BY depatments;
+22-SELECT departments, COUNT(*) FROM employees Having COUNT(*) > 2;
+
+PALINDROME NUMBER
+  scanner sc = new Scanner(System.in);
+  int n = sc.nextInt();
+  int original = n;
+  int reverse = 0;
+  while(n>0){
+  int digit = n % 10;
+  reverse = reverse * 10 + digit;
+n = n / 10;
+
+}
+if(original == reverse){
+System.out.println("palindrome");
+}
+else{ 
+System.out.println("not a palindrome");
+}
+
+
+SECOND LARGEST
+
+int[] arr = {10,20,30,40,50};
+int largest = arr[0];
+int SecondLargest = Integer.MIN_VALUE;
+for(int i = 1; i < arr.length; i++){
+if(arr[i] > largest){
+SecondLargest = largest;
+largest = arr[i];
+}
+else if(arr[i] > SecondLargest && arr[i] != largest){
+ SecondLargest = arr[i];
+}
+}
+System.out.println("largest is" +largest);
+System.out.println("second largest is" +SecondLargest);
+
+

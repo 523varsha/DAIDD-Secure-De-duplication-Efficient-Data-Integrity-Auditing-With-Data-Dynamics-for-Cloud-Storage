@@ -1,0 +1,31 @@
+1) Cross-Domain Data Processing based on Computer Technology and Big Data
+2) ABDM: Anonymity-Based Big Data Management for Protecting Healthcare Data from Privacy Breach
+3) Secret Specification Based Personalized Privacy-Preserving Analysis in Big Data
+4) Exploring Pricing, Trading, and Protection in the Big Data Market
+5) A High-Speed Compression and Secure Authentication Framework for Data Sharing Cloud-Enabled Big Data Environments
+6) Application of Big Data in user Demand Analysis of g Data Empowering the Internet of Things Data Collection in Smart Agriculture
+10) DataPoll: A Tool Facilitating Big Data Research in Social Sciences
+11) Big Data in Social Media: Analyzing Trends, Patterns and Challenges
+12) Blockchain-Enabled Secure Collaborative Model Learning Using Differential Privacy for IoT-Based Big Data Analytics
+13) Big Data Utilization for Disease Forecasting from Medical Treatment Organizations
+14) Federated Learning for Protecting Privacy in Big Data Networks
+15) Hybrid Data Fusion for Elegant Emotion Recognition in Cloud-Based Big Data Systems
+16) AI-Powered Real-Time Big Data Analytics for ICU Resource Management
+17) An Efficient Approach to Data Clustering Using the K-Means Algorithm in Big Data Analytics
+18) Using Big Data and Kafka to Track Resource Utilization in Real Time
+19) Secure Cloud-Storage-Based Big Data Analytics Scheme for Intelligent Vehicles Environment
+20) Big Data Analytics for Credit Risk Assessment
+21) Security and Privacy Concerns in Big Data Analytics: An Empirical Study
+22) A Lightweight and Fine-grained Ciphertext Search Scheme for Big Data Assisted by Proxy Servers
+23) Energy Consumption Optimization using Big Data Analytics for Smart Grid Management
+24) Distributed Intrusion Detection System using Kafka and Spark Streaming
+25) Applying Machine Learning on Big Data With Apache Spark
+26) Big Data and Machine Learning for Climate Change Prediction: An Integrated Approach to Environmental Monitoring
+27) Federated Learning in Big Data with IoT for Intrusion Detection
+28) Ensemble Clustering on Big Data
+29) Big Data Time Series Prediction Based on Feature-Enhanced Transformer Model
+30) Scalable Brain Stroke Prediction Using PySpark: A Big Data Approachhttps://universe.roboflow.com/research-vpani/fish-detection-7efl0
+
+https://github.com/remigenet/TKAT
+
+https://www.kaggle.com/datasets/danialsharifrazi/cad-cardiac-mri-dataset

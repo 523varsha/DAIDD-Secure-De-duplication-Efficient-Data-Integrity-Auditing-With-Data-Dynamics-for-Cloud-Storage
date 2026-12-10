@@ -1,0 +1,16 @@
+create database diadd;
+use diadd;
+
+create table register(username varchar(30) primary key,
+password varchar(30),
+contact varchar(12),
+email varchar(30),
+address varchar(40));
+
+create table outsource(username varchar(50),
+filename varchar(50),
+file_auth varchar(1000),
+upload_date varchar(30),
+file_tag varchar(1000));
+
+
